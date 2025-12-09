@@ -1,0 +1,60 @@
+.q{
+text-align: center;
+background-color: aqua;
+border-radius: 20px;
+border: 5px solid red;
+}
+.width{
+color: red;
+
+
+}
+.r{
+    color: green;
+}
+.t{
+background-color: yellow;
+text-align: center;
+color: green;
+}
+.y{
+background-color: yellow;
+color: green;
+
+}
+.g{
+width: 150px;
+height: 30px;
+color: white;
+background-color: rgb(53, 125, 233);
+border: none;
+
+}
+.d{
+text-align: center;
+background-color: yellow;
+color: green;
+
+}
+.p{
+background-color: black;
+color: white;
+
+}
+.c{
+color: white;
+background-color: red;
+
+}
+.f{
+color: white;
+background-color: green;
+
+}
+.l{
+color: white;
+background-color: blue;
+}
+
+
+
